@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doce Encanto - Loja de Bolos</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>🎂 Doce Encanto</h1>
+    <nav>
+        <a href="#vitrine">Bolos</a>
+        <a href="#carrinho">Carrinho</a>
+    </nav>
+</header>
+
+<main>
+    <section class="banner">
+        <h2>Os melhores bolos para adoçar seu dia!</h2>
+        <p>Feitos com carinho e muito sabor.</p>
+    </section>
+
+    <section class="container">
+        <h2>Nossos Bolos</h2>
+        <div id="vitrine"></div>
+    </section>
+
+    <section class="container" id="carrinho">
+        <h2>Meu Carrinho 🛒</h2>
+        <div id="lista-carrinho"></div>
+        <h3>Total: <span id="total">R$ 0,00</span></h3>
+        <button id="finalizar">Finalizar Compra</button>
+    </section>
+
+    <section class="container" id="checkout" hidden>
+        <h2>Endereço de Entrega</h2>
+        <p>Total: <strong id="total-checkout"></strong></p>
+
+        <form id="form-checkout">
+            <label for="cep">CEP:</label>
+            <input id="cep" required maxlength="9">
+            <button type="button" id="buscar-cep">Buscar CEP</button>
+
+            <p id="mensagem-cep" aria-live="polite"></p>
+
+            <label for="rua">Rua:</label>
+            <input id="rua" required>
+
+            <label for="bairro">Bairro:</label>
+            <input id="bairro" required>
+
+            <label for="cidade">Cidade:</label>
+            <input id="cidade" required>
+
+            <label for="uf">UF:</label>
+            <input id="uf" required maxlength="2">
+
+            <label for="numero">Número:</label>
+            <input id="numero" required>
+
+            <button type="submit">Confirmar Pedido</button>
+        </form>
+    </section>
+
+    <section id="mensagem-final" hidden></section>
+</main>
+
+<footer>
+    <p>© 2026 Doce Encanto - Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
