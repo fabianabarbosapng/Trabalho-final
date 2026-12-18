@@ -1,5 +1,16 @@
 css
 
+.produto img {
+    width: 50%;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.img-produto {
+    width: 150px;
+}
+
 * {
     margin: 0;
     padding: 0;
